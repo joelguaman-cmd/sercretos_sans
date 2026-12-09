@@ -3,6 +3,7 @@ package dev.sans.secretos;
 import dev.sans.secretos.client.ClientHandlers;
 import dev.sans.secretos.network.AlbumPayload;
 import dev.sans.secretos.network.AlbumServicio;
+import dev.sans.secretos.network.NuevoSecretoPayload;
 import dev.sans.secretos.network.PedirAlbumPayload;
 import net.minecraft.commands.Commands;
 import net.minecraft.server.level.ServerPlayer;
@@ -32,6 +33,8 @@ public class SecretosSans {
         // Se usan lambdas para no cargar clases de cliente en un servidor dedicado
         registrar.playToClient(AlbumPayload.TYPE, AlbumPayload.STREAM_CODEC,
                 (payload, ctx) -> ClientHandlers.onAlbum(payload, ctx));
+        registrar.playToClient(NuevoSecretoPayload.TYPE, NuevoSecretoPayload.STREAM_CODEC,
+                (payload, ctx) -> ClientHandlers.onNuevo(payload, ctx));
         registrar.playToServer(PedirAlbumPayload.TYPE, PedirAlbumPayload.STREAM_CODEC,
                 (payload, ctx) -> {
                     if (ctx.player() instanceof ServerPlayer jugador) {

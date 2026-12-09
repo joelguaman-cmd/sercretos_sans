@@ -8,9 +8,11 @@ import dev.sans.secretos.SecretosSans;
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
+import java.text.Collator;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -79,6 +81,11 @@ public final class AlbumCatalog {
         } catch (Exception ex) {
             ex.printStackTrace();
         }
+        // orden alfabetico (sin distinguir mayusculas ni tildes)
+        Collator col = Collator.getInstance(Locale.forLanguageTag("es"));
+        col.setStrength(Collator.PRIMARY);
+        catalog.categories.sort((a, b) -> col.compare(a.name(), b.name()));
+        catalog.entries.sort((a, b) -> col.compare(a.name(), b.name()));
         return catalog;
     }
 }
