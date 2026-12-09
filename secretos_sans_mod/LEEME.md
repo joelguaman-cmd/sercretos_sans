@@ -5,19 +5,19 @@
 
 ## Qué hace
 - **Tecla K** (se puede cambiar en Controles) o comando **/secretos**: abre el álbum.
-- **Aviso sutil** al encontrar un personaje (lo detecta solo, mirando el tag `visto_<id>`): un tintineo suave y una
-  pastilla discreta arriba al centro ("★ Nuevo secreto en el álbum [K]") que se desvanece en unos 3 segundos.
-- **4 categorías amplias**, ordenadas alfabéticamente: Amigos, Cine/series/literatura, Gente real y Videojuegos y anime.
-  Los personajes de cada una también van en orden alfabético. Se pueden cambiar en `secretos.json`.
-- Interfaz con animaciones: el panel entra deslizándose, las tarjetas aparecen una a una, brillo al pasar el ratón,
-  marcador de categoría animado, barras de progreso con brillo, desplazamiento suave y avatares con la inicial.
-- Los personajes recién encontrados llevan una marca **NUEVO** parpadeante (y un punto en su categoría) hasta que los miras.
-- Abajo, el detalle del personaje. Si Sans ya te lo ha contado, su dato curioso **se escribe poco a poco**.
-- Categorías completas marcadas con ★.
+- **Aviso sutil** al encontrar un personaje (lo detecta solo, mirando el tag `visto_<id>`): tintineo suave y una pastilla
+  discreta arriba ("★ Nuevo secreto en el álbum [K]") que se desvanece en unos 3 segundos.
+- **3 categorías** (alfabéticas): Cine, series y literatura / Personas / Videojuegos y anime. Los personajes también van en orden alfabético.
+- Interfaz animada: el panel entra deslizándose, partículas flotando, título que brilla, tarjetas que "saltan" al aparecer,
+  brillo al pasar el ratón, onda al elegir, marcador de categoría animado, barras de progreso con destello, scroll suave.
+- Los recién encontrados llevan una marca **NUEVO** parpadeante.
+- Abajo, el detalle: el dato curioso **se escribe poco a poco con la voz de Sans** (3 frases de voz al azar mientras escribe).
+  Si el texto es largo, se desplaza con la rueda del ratón encima del panel.
+- Los textos del álbum son los de los diálogos del NPC de Sans.
 
 ## Antes de compilar
-Escribe los datos de tus amigos (Simio, Chopo, Roc, Getus, MonsterJosu, José Luis) en
-`src/main/resources/assets/secretos_sans/secretos.json` (campo `dato`).
+Los textos ya vienen de tu NPC de Sans. Si cambias un diálogo, cambia también el campo `dato` en
+`src/main/resources/assets/secretos_sans/secretos.json` y vuelve a compilar.
 
 ## Opción fácil: que GitHub lo compile por ti (no hay que instalar nada)
 1. Crea una cuenta gratis en github.com (si no tienes).
