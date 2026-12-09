@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="secretos_sans"
+version="1.0.0"
+displayName="Secretos de Sans"
+description='''Album de personajes secretos que encuentras por el mundo y que Sans te cuenta.
+Lee los tags visto_<id> y contado_<id> del jugador. Se abre con /secretos o con la tecla K.'''
+
+[[dependencies.secretos_sans]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.secretos_sans]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
